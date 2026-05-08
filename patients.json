@@ -1,0 +1,51 @@
+{
+  "p1":{
+    "name": "Ravi",
+    "age": 28,
+    "gender": "male",
+    "height": 1.65,
+    "weight": 70.9,
+    "bmi": 26.03,
+    "verdict": "Overweight"
+  },
+  "p2":{
+    "name": "Sinha",
+    "age": 30,
+    "city": "Bangalore",
+    "gender": "female",
+    "height": 1.55,
+    "weight": 59,
+    "bmi": 24.57,
+    "verdict": "Normal"
+  },
+  "p3":{
+    "name": "Arya Sharma",
+    "city": "Guwahati",
+    "age": 33,
+    "gender": "female",
+    "height": 1.67,
+    "weight": 68,
+    "bmi": 24.37,
+    "verdict": "Normal"
+  },
+  "p4":{
+    "name": "Pooja",
+    "city": "Pune",
+    "age": 25,
+    "gender": "male",
+    "height": 1.72,
+    "weight": 75,
+    "bmi": 25.37,
+    "verdict": "Overweight"
+  },
+  "p5":{
+    "name": "Neha Sinha",
+    "city": "Kolkata",
+    "age": 28,
+    "gender": "female",
+    "height": 1.55,
+    "weight": 57,
+    "bmi": 23.73,
+    "verdict": "Normal"
+  }
+}
